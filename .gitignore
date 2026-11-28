@@ -57,3 +57,10 @@ Thumbs.db
 
 # Modo local: base embebida y datos de prueba de la maquina de cada uno
 .local/
+
+# Skills y agentes enlazados desde devenv; las speckit-* sí se versionan
+.claude/skills/*
+!.claude/skills/speckit-*/
+.agents/skills/*
+!.agents/skills/speckit-*/
+.claude/agents/
